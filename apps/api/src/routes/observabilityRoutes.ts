@@ -1,5 +1,5 @@
 import { Router } from "express";
-import type { FeatureConfig, ObservabilitySnapshot } from "@alignerr/contracts";
+import type { FeatureConfig, ObservabilitySnapshot } from "@finn/contracts";
 import type { PredictableCache } from "../infrastructure/cache/predictableCache.js";
 import type { StructuredLogger } from "../infrastructure/observability/logger.js";
 import type { MetricsCollector } from "../infrastructure/observability/metrics.js";

@@ -1,4 +1,4 @@
-import type { ErrorCode } from "@alignerr/contracts";
+import type { ErrorCode } from "@finn/contracts";
 
 export class AppError extends Error {
   constructor(

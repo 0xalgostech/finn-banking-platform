@@ -1,5 +1,5 @@
 import type { DatabaseSync } from "node:sqlite";
-import type { FeatureConfig, UpdateFeatureRequest } from "@alignerr/contracts";
+import type { FeatureConfig, UpdateFeatureRequest } from "@finn/contracts";
 
 interface FeatureRow {
   key: string;

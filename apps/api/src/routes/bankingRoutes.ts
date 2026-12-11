@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { ConversationalRequestSchema } from "@alignerr/contracts";
+import { ConversationalRequestSchema } from "@finn/contracts";
 import type { BankingWorkflowService } from "../services/bankingWorkflowService.js";
 
 export function createBankingRoutes(bankingService: BankingWorkflowService): Router {

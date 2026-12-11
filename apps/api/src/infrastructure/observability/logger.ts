@@ -1,4 +1,4 @@
-import type { LogLevel, StructuredLogEntry } from "@alignerr/contracts";
+import type { LogLevel, StructuredLogEntry } from "@finn/contracts";
 
 const SENSITIVE_KEY_PATTERN = /(accountnumber|cardnumber|ssn|token|password|secret)/i;
 

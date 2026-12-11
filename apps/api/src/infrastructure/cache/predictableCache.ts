@@ -1,4 +1,4 @@
-import type { CacheMetrics } from "@alignerr/contracts";
+import type { CacheMetrics } from "@finn/contracts";
 
 interface CacheEntry<T> {
   value: T;

@@ -1,5 +1,5 @@
 {
-  "name": "@alignerr/api",
+  "name": "@finn/api",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
@@ -11,7 +11,7 @@
     "test:load": "tsx scripts/loadTest.ts"
   },
   "dependencies": {
-    "@alignerr/contracts": "1.0.0",
+    "@finn/contracts": "1.0.0",
     "cors": "^2.8.5",
     "express": "^5.1.0",
     "zod": "^3.24.2"

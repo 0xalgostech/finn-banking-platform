@@ -1,6 +1,6 @@
 import type { NextFunction, Request, Response } from "express";
 import { ZodError } from "zod";
-import type { ApiErrorEnvelope } from "@alignerr/contracts";
+import type { ApiErrorEnvelope } from "@finn/contracts";
 import type { StructuredLogger } from "../infrastructure/observability/logger.js";
 import { AppError } from "../services/appError.js";
 

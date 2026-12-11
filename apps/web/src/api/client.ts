@@ -8,7 +8,7 @@ import type {
   FeatureListResponse,
   ObservabilitySnapshot,
   UpdateFeatureRequest,
-} from "@alignerr/contracts";
+} from "@finn/contracts";
 
 export class ApiClientError extends Error {
   constructor(

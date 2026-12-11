@@ -1,4 +1,4 @@
-import { ALLOWED_WORKFLOW_TRANSITIONS, type WorkflowState } from "@alignerr/contracts";
+import { ALLOWED_WORKFLOW_TRANSITIONS, type WorkflowState } from "@finn/contracts";
 import type { StructuredLogger } from "../infrastructure/observability/logger.js";
 import type { BankingRepository } from "../infrastructure/persistence/bankingRepository.js";
 

@@ -1,5 +1,5 @@
 {
-  "name": "@alignerr/web",
+  "name": "@finn/web",
   "version": "1.0.0",
   "type": "module",
   "scripts": {
@@ -9,7 +9,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@alignerr/contracts": "1.0.0",
+    "@finn/contracts": "1.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },

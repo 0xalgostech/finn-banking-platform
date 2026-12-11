@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { FeatureConfig } from "@alignerr/contracts";
+import type { FeatureConfig } from "@finn/contracts";
 import { PredictableCache } from "../../src/infrastructure/cache/predictableCache.js";
 import { StructuredLogger } from "../../src/infrastructure/observability/logger.js";
 import { createDatabase } from "../../src/infrastructure/persistence/database.js";

@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { FeatureConfig } from "@alignerr/contracts";
+import type { FeatureConfig } from "@finn/contracts";
 import { ApiClientError, apiClient } from "../api/client.js";
 
 export function FeatureManager() {

@@ -1,5 +1,5 @@
 import { Router } from "express";
-import { FeatureKeySchema, UpdateFeatureRequestSchema } from "@alignerr/contracts";
+import { FeatureKeySchema, UpdateFeatureRequestSchema } from "@finn/contracts";
 import type { FeatureService } from "../services/featureService.js";
 
 export function createFeatureRoutes(featureService: FeatureService): Router {

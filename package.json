@@ -1,5 +1,5 @@
 {
-  "name": "alignerr-banking-platform",
+  "name": "finn-banking-platform",
   "version": "1.0.0",
   "private": true,
   "workspaces": [
@@ -7,11 +7,11 @@
     "apps/*"
   ],
   "scripts": {
-    "build": "npm run build --workspace=@alignerr/contracts && npm run build --workspace=@alignerr/api && npm run build --workspace=@alignerr/web",
-    "dev:api": "npm run dev --workspace=@alignerr/api",
-    "dev:web": "npm run dev --workspace=@alignerr/web",
-    "test": "npm run test --workspace=@alignerr/api",
-    "test:load": "npm run test:load --workspace=@alignerr/api",
-    "typecheck": "npm run typecheck --workspace=@alignerr/contracts && npm run typecheck --workspace=@alignerr/api && npm run typecheck --workspace=@alignerr/web"
+    "build": "npm run build --workspace=@finn/contracts && npm run build --workspace=@finn/api && npm run build --workspace=@finn/web",
+    "dev:api": "npm run dev --workspace=@finn/api",
+    "dev:web": "npm run dev --workspace=@finn/web",
+    "test": "npm run test --workspace=@finn/api",
+    "test:load": "npm run test:load --workspace=@finn/api",
+    "typecheck": "npm run typecheck --workspace=@finn/contracts && npm run typecheck --workspace=@finn/api && npm run typecheck --workspace=@finn/web"
   }
 }

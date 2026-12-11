@@ -1,4 +1,4 @@
-import type { FeatureConfig, UpdateFeatureRequest } from "@alignerr/contracts";
+import type { FeatureConfig, UpdateFeatureRequest } from "@finn/contracts";
 import type { PredictableCache } from "../infrastructure/cache/predictableCache.js";
 import type { StructuredLogger } from "../infrastructure/observability/logger.js";
 import type { FeatureRepository } from "../infrastructure/persistence/featureRepository.js";

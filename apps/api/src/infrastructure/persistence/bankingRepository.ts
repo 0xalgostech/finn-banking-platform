@@ -5,7 +5,7 @@ import type {
   BankingWorkflow,
   WorkflowState,
   WorkflowTransitionRecord,
-} from "@alignerr/contracts";
+} from "@finn/contracts";
 
 interface AccountRow {
   account_id: string;

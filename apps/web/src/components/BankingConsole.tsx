@@ -4,7 +4,7 @@ import type {
   BankingIntent,
   BankingWorkflow,
   ConversationalRequest,
-} from "@alignerr/contracts";
+} from "@finn/contracts";
 import { ApiClientError, apiClient } from "../api/client.js";
 
 function formatUsd(cents: number): string {

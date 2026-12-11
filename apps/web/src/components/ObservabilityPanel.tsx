@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { ObservabilitySnapshot } from "@alignerr/contracts";
+import type { ObservabilitySnapshot } from "@finn/contracts";
 import { apiClient } from "../api/client.js";
 
 export function ObservabilityPanel() {

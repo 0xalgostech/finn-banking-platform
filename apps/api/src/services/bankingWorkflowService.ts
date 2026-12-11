@@ -6,7 +6,7 @@ import {
   type ConversationalRequest,
   type ConversationalResponse,
   type WorkflowState,
-} from "@alignerr/contracts";
+} from "@finn/contracts";
 import type { StructuredLogger } from "../infrastructure/observability/logger.js";
 import type { BankingRepository } from "../infrastructure/persistence/bankingRepository.js";
 import { AppError } from "./appError.js";

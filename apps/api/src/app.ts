@@ -1,6 +1,6 @@
 import cors from "cors";
 import express from "express";
-import type { FeatureConfig } from "@alignerr/contracts";
+import type { FeatureConfig } from "@finn/contracts";
 import { PredictableCache } from "./infrastructure/cache/predictableCache.js";
 import { StructuredLogger } from "./infrastructure/observability/logger.js";
 import { MetricsCollector } from "./infrastructure/observability/metrics.js";
